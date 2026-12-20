@@ -8,3 +8,12 @@
 /* Release titles and listening platforms stay readable on narrow displays. */
 .card-info{align-items:flex-start;flex-direction:column;justify-content:flex-start;gap:6px;min-width:0}.card-info h3{font-size:clamp(1.2rem,2.1vw,1.9rem);line-height:1.13;overflow-wrap:anywhere;max-width:100%}.card-info span{text-align:left}
 @media(max-width:480px){.card-info h3{font-size:1.2rem}}
+
+/* Privacy and optional analytics controls */
+.consent-panel[hidden],.consent-panel [hidden]{display:none!important}
+.consent-panel{position:fixed;z-index:20;bottom:0;left:0;right:0;background:var(--paper);color:var(--ink);border-top:2px solid var(--ink);box-shadow:0 -4px 24px #13131320;padding:18px 5vw calc(18px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:24px;max-height:70vh;overflow:auto}
+.consent-copy{flex:1;min-width:0}.consent-copy h2{font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.15;letter-spacing:-.03em;margin-bottom:8px}.consent-copy p{font-size:.92rem;line-height:1.45;max-width:80ch}.consent-policy{display:inline-block;font-size:.81rem;font-weight:700;text-decoration:underline;margin-top:8px}
+.consent-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.consent-actions .button{flex:1;white-space:nowrap;min-width:145px}.consent-cancel{border:0;background:none;color:var(--ink);text-decoration:underline;padding:8px}
+.footer-privacy{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:.8rem}.footer-privacy button{color:inherit;background:none;border:0;text-decoration:underline;padding:4px 0}.footer-privacy a{text-decoration:underline;text-underline-offset:3px}
+.privacy-main{max-width:900px;margin:auto;padding:clamp(32px,6vw,80px) 5vw}.privacy-main h1{font-size:clamp(2.4rem,5vw,5rem);margin-bottom:30px}.privacy-main section{margin:0 0 25px}.privacy-main h2{font-size:clamp(1.25rem,2.4vw,1.8rem);line-height:1.2;letter-spacing:-.035em;margin-bottom:10px}.privacy-main p{max-width:75ch}.privacy-main li a{text-decoration:underline}.privacy-actions{margin-top:20px}
+@media(max-width:760px){.consent-panel{display:block;padding:15px 5vw calc(15px + env(safe-area-inset-bottom))}.consent-actions{margin-top:13px}.consent-actions .button{min-width:0;white-space:normal;text-align:center;padding:11px 8px}.consent-copy p{font-size:.87rem}.consent-actions .consent-cancel{flex-basis:100%}}
