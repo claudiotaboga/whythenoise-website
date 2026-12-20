@@ -8,5 +8,5 @@ Static, responsive official artist website in Italian and English, published wit
 - Update the two translations via data-it / data-en in HTML; script.js handles language switching.
 - Update press/index.html and the PDF together if metadata changes.
 - Use assets/ for promotional images. Do not upload unpublished master audio.
-- The contact link currently uses Instagram. Replace it with the press email only after the mailbox works.
-- Domain: do not add CNAME until whythenoise.it is activated and DNS has been configured and verified. Current site is at https://claudiotaboga.github.io/whythenoise-website/
+- Official contact: contact@whythenoise.it. Preserve Instagram as an alternative contact.
+- Domain: whythenoise.it is the verified custom domain, configured via Aruba DNS. Preserve the CNAME file and existing mailbox DNS settings.
