@@ -1,5 +1,56 @@
 [
-{"title":"Fuori posto","image":"assets/fuori-posto.webp","url":"https://open.spotify.com/track/6fohABWyCwer5iOa7J7HHr","status":{"it":"Ascolta ↗","en":"Listen ↗"}},
-{"title":"Modalità aereo","image":"assets/modalita-aereo.webp","status":{"it":"Progetto","en":"Project"}},
-{"title":"Non ancora","image":"assets/non-ancora.webp","status":{"it":"Progetto","en":"Project"}}
+  {
+    "title": "Come i Jalisse a Sanremo",
+    "image": "assets/come-i-jalisse-a-sanremo.webp",
+    "url": "https://open.spotify.com/artist/29gtG4dlqtavh1AdffM79r",
+    "status": {
+      "it": "Profilo Spotify ↗",
+      "en": "Spotify profile ↗"
+    }
+  },
+  {
+    "title": "Crăciun fericit, mai mult sau mai puțin",
+    "image": "assets/craciun-fericit.webp",
+    "url": "https://music.amazon.it/albums/B0HWMJNSZ7",
+    "status": {
+      "it": "Amazon Music ↗",
+      "en": "Amazon Music ↗"
+    }
+  },
+  {
+    "title": "Buon Natale, piu' o meno",
+    "image": "assets/buon-natale.webp",
+    "url": "https://music.amazon.it/albums/B0HVW31RJZ",
+    "status": {
+      "it": "Amazon Music ↗",
+      "en": "Amazon Music ↗"
+    }
+  },
+  {
+    "title": "Modalità aereo",
+    "image": "assets/modalita-aereo.webp",
+    "url": "https://music.amazon.it/tracks/B0HV2LRZS9",
+    "status": {
+      "it": "Amazon Music ↗",
+      "en": "Amazon Music ↗"
+    }
+  },
+  {
+    "title": "Fuori posto",
+    "image": "assets/fuori-posto.webp",
+    "url": "https://open.spotify.com/track/6fohABWyCwer5iOa7J7HHr",
+    "status": {
+      "it": "Spotify ↗",
+      "en": "Spotify ↗"
+    }
+  },
+  {
+    "title": "Non ancora",
+    "image": "assets/non-ancora.webp",
+    "url": "https://open.spotify.com/artist/29gtG4dlqtavh1AdffM79r",
+    "status": {
+      "it": "Profilo Spotify ↗",
+      "en": "Spotify profile ↗"
+    }
+  }
 ]
