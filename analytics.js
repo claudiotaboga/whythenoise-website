@@ -127,7 +127,7 @@
     if (u.protocol!=="https:" && u.protocol!=="http:") return;
     const host=u.hostname.toLowerCase();
     const card=link.closest(".release");
-    const release=card?.querySelector("h3")?.textContent?.trim() || (u.pathname==="/track/6fohABWyCwer5iOa7J7HHr"?"Fuori posto":"");
+    const release=link.dataset.releaseTitle || card?.querySelector("h3")?.textContent?.trim() || (u.pathname==="/track/6fohABWyCwer5iOa7J7HHr"?"Fuori posto":"");
     if (host==="open.spotify.com" || host==="music.amazon.it") {
       const isProfile=host==="open.spotify.com" && u.pathname.startsWith("/artist/");
       track("music_click",{
@@ -135,6 +135,8 @@
         destination_type:isProfile?"artist_profile":"release",
         ...(release?{release_title:release}:{})
       });
+    } else if (u.origin===location.origin && u.pathname==="/natale/") {
+      track("christmas_landing_click",{release_title:"Buon Natale, più o meno"});
     } else if (u.origin===location.origin && /\/WTN-Press-Kit\.pdf$/i.test(u.pathname)) {
       track("presskit_download",{file_name:"WTN-Press-Kit.pdf"});
     } else if (host==="www.youtube.com" || host==="www.instagram.com") {

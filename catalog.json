@@ -1,5 +1,14 @@
 [
   {
+    "title": "Buon Natale, più o meno",
+    "image": "assets/buon-natale.webp",
+    "url": "natale/",
+    "status": {
+      "it": "Scopri e ascolta →",
+      "en": "Discover and listen →"
+    }
+  },
+  {
     "title": "Come i Jalisse a Sanremo",
     "image": "assets/come-i-jalisse-a-sanremo.webp",
     "url": "https://open.spotify.com/track/2vlsSqAWHChlvB254AfkT8",
@@ -12,15 +21,6 @@
     "title": "Crăciun fericit, mai mult sau mai puțin",
     "image": "assets/craciun-fericit.webp",
     "url": "https://music.amazon.it/albums/B0HWMJNSZ7",
-    "status": {
-      "it": "Amazon Music ↗",
-      "en": "Amazon Music ↗"
-    }
-  },
-  {
-    "title": "Buon Natale, piu' o meno",
-    "image": "assets/buon-natale.webp",
-    "url": "https://music.amazon.it/albums/B0HVW31RJZ",
     "status": {
       "it": "Amazon Music ↗",
       "en": "Amazon Music ↗"
