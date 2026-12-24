@@ -135,7 +135,7 @@
         destination_type:isProfile?"artist_profile":"release",
         ...(release?{release_title:release}:{})
       });
-    } else if (u.origin===location.origin && u.pathname==="/natale/") {
+    } else if (u.origin===location.origin && ["/natale/","/ro/craciun/","/ko/christmas/"].includes(u.pathname)) {
       track("christmas_landing_click",{release_title:"Buon Natale, più o meno"});
     } else if (u.origin===location.origin && /\/WTN-Press-Kit\.pdf$/i.test(u.pathname)) {
       track("presskit_download",{file_name:"WTN-Press-Kit.pdf"});
