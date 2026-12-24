@@ -128,10 +128,10 @@
     const host=u.hostname.toLowerCase();
     const card=link.closest(".release");
     const release=link.dataset.releaseTitle || card?.querySelector("h3")?.textContent?.trim() || (u.pathname==="/track/6fohABWyCwer5iOa7J7HHr"?"Fuori posto":"");
-    if (host==="open.spotify.com" || host==="music.amazon.it") {
+    if (host==="open.spotify.com" || host==="music.amazon.it" || (host==="www.youtube.com" && link.dataset.releaseTitle)) {
       const isProfile=host==="open.spotify.com" && u.pathname.startsWith("/artist/");
       track("music_click",{
-        music_platform:host==="open.spotify.com"?"Spotify":"Amazon Music",
+        music_platform:host==="open.spotify.com"?"Spotify":host==="www.youtube.com"?"YouTube":"Amazon Music",
         destination_type:isProfile?"artist_profile":"release",
         ...(release?{release_title:release}:{})
       });
