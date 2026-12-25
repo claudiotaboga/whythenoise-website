@@ -11,10 +11,12 @@
   {
     "title": "Come i Jalisse a Sanremo",
     "image": "assets/come-i-jalisse-a-sanremo.webp",
-    "url": "https://open.spotify.com/track/2vlsSqAWHChlvB254AfkT8",
+    "url": "/come-i-jalisse-a-sanremo/",
     "status": {
-      "it": "Spotify ↗",
-      "en": "Spotify ↗"
+      "it": "Scopri e ascolta →",
+      "en": "Discover and listen →",
+      "ro": "Descoperă și ascultă →",
+      "ko": "곡 소개 및 감상 →"
     }
   },
   {
