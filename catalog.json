@@ -1,5 +1,16 @@
 [
   {
+    "title": "겉돌아 (Fuori posto · Korean Version)",
+    "image": "assets/geotdora.webp",
+    "url": "/ko/fuori-posto/",
+    "status": {
+      "it": "Versione coreana →",
+      "en": "Korean version →",
+      "ro": "Versiunea coreeană →",
+      "ko": "곡 소개 및 감상 →"
+    }
+  },
+  {
     "title": "Buon Natale, più o meno",
     "image": "assets/buon-natale.webp",
     "url": "natale/",
