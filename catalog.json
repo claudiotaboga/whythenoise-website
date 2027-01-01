@@ -37,8 +37,8 @@
     "image": "assets/fuori-posto.webp",
     "url": "https://open.spotify.com/track/6fohABWyCwer5iOa7J7HHr",
     "status": {
-      "it": "Spotify ↗",
-      "en": "Spotify ↗"
+      "it": "Spotify →",
+      "en": "Spotify →"
     }
   },
   {
@@ -46,10 +46,10 @@
     "image": "assets/modalita-aereo.webp",
     "url": "https://open.spotify.com/track/3ciUQxtgctzZrHhDdsFcWk",
     "status": {
-      "it": "Spotify ↗",
-      "en": "Spotify ↗",
-      "ro": "Spotify ↗",
-      "ko": "Spotify ↗"
+      "it": "Spotify →",
+      "en": "Spotify →",
+      "ro": "Spotify →",
+      "ko": "Spotify →"
     }
   },
   {
@@ -57,10 +57,10 @@
     "image": "assets/non-ancora.webp",
     "url": "https://open.spotify.com/album/2x6mBkgcsgsHpzYXcFw3fg",
     "status": {
-      "it": "Spotify ↗",
-      "en": "Spotify ↗",
-      "ro": "Spotify ↗",
-      "ko": "Spotify ↗"
+      "it": "Spotify →",
+      "en": "Spotify →",
+      "ro": "Spotify →",
+      "ko": "Spotify →"
     }
   }
 ]
