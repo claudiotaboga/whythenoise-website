@@ -125,22 +125,26 @@
     if (!link) return;
     let u; try {u=new URL(link.href,location.href);} catch(e){return;}
     if (u.protocol!=="https:" && u.protocol!=="http:") return;
-    const host=u.hostname.toLowerCase();
+    const host=u.hostname.toLowerCase().replace(/^www\./,"");
     const card=link.closest(".release");
     const release=link.dataset.releaseTitle || card?.querySelector("h3")?.textContent?.trim() || (u.pathname==="/track/6fohABWyCwer5iOa7J7HHr"?"Fuori posto":"");
-    if (host==="open.spotify.com" || host==="music.amazon.it" || (host==="www.youtube.com" && link.dataset.releaseTitle)) {
-      const isProfile=host==="open.spotify.com" && u.pathname.startsWith("/artist/");
-      track("music_click",{
-        music_platform:host==="open.spotify.com"?"Spotify":host==="www.youtube.com"?"YouTube":"Amazon Music",
-        destination_type:isProfile?"artist_profile":"release",
-        ...(release?{release_title:release}:{})
-      });
+    const campaign=link.dataset.campaign || new URL(location.href).searchParams.get("utm_campaign") || "";
+    const campaignParams=/^[a-zA-Z0-9_-]{1,80}$/.test(campaign)?{campaign_name:campaign}:{};
+    const platforms={"open.spotify.com":"Spotify","music.youtube.com":"YouTube Music","youtube.com":"YouTube","youtu.be":"YouTube","tiktok.com":"TikTok","instagram.com":"Instagram","facebook.com":"Facebook","music.apple.com":"Apple Music","deezer.com":"Deezer"};
+    if (link.dataset.reel) {
+      track("reel_click",{reel_title:link.dataset.reel,social_platform:platforms[host]||host,...(release?{release_title:release}:{}),...campaignParams});
+    } else if (host==="open.spotify.com" || /^music\.amazon\.(it|co\.uk|com|com\.au|de|fr|es|ro|co\.jp)$/.test(host) || ["music.youtube.com","music.apple.com","deezer.com"].includes(host) || (["youtube.com","youtu.be"].includes(host)&&link.dataset.releaseTitle)) {
+      const isProfile=host==="open.spotify.com"&&u.pathname.startsWith("/artist/");
+      track("music_click",{music_platform:platforms[host]||"Amazon Music",destination_type:isProfile||u.pathname.includes("/artist/")?"artist_profile":"release",...(release?{release_title:release}:{}),...campaignParams});
     } else if (u.origin===location.origin && ["/natale/","/ro/craciun/","/ko/christmas/"].includes(u.pathname)) {
       track("christmas_landing_click",{release_title:"Buon Natale, più o meno"});
-    } else if (u.origin===location.origin && /\/WTN-Press-Kit\.pdf$/i.test(u.pathname)) {
-      track("presskit_download",{file_name:"WTN-Press-Kit.pdf"});
-    } else if (host==="www.youtube.com" || host==="www.instagram.com") {
-      track("social_click",{social_platform:host==="www.youtube.com"?"YouTube":"Instagram"});
+    } else if (u.origin===location.origin && /\/WTN-(Press-Kit|Artist-Overview-2027)\.pdf$/i.test(u.pathname)) {
+      track("presskit_download",{file_name:u.pathname.split("/").pop()});
+    } else if (u.origin===location.origin && /\/(mi-ami-come-gucci|come-i-jalisse-a-sanremo|ko\/fuori-posto)\/$/.test(u.pathname)) {
+      const title=u.pathname.includes("mi-ami-come-gucci")?"Mi ami come Gucci":u.pathname.includes("come-i-jalisse-a-sanremo")?"Come i Jalisse a Sanremo":"겉돌아";
+      track("campaign_landing_click",{release_title:title,...campaignParams});
+    } else if (["youtube.com","youtu.be","instagram.com","facebook.com","tiktok.com"].includes(host)) {
+      track("social_click",{social_platform:platforms[host],...campaignParams});
     }
   },true);
 })();

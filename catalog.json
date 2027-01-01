@@ -1,22 +1,13 @@
 [
   {
-    "title": "겉돌아 (Fuori posto · Korean Version)",
-    "image": "assets/geotdora.webp",
-    "url": "/ko/fuori-posto/",
+    "title": "Mi ami come Gucci",
+    "image": "assets/mi-ami-come-gucci.webp",
+    "url": "/mi-ami-come-gucci/",
     "status": {
-      "it": "Versione coreana →",
-      "en": "Korean version →",
-      "ro": "Versiunea coreeană →",
-      "ko": "곡 소개 및 감상 →"
-    }
-  },
-  {
-    "title": "Buon Natale, più o meno",
-    "image": "assets/buon-natale.webp",
-    "url": "natale/",
-    "status": {
-      "it": "Scopri e ascolta →",
-      "en": "Discover and listen →"
+      "it": "Nuova uscita →",
+      "en": "New release →",
+      "ro": "Lansare nouă →",
+      "ko": "최신 싱글 →"
     }
   },
   {
@@ -31,21 +22,14 @@
     }
   },
   {
-    "title": "Crăciun fericit, mai mult sau mai puțin",
-    "image": "assets/craciun-fericit.webp",
-    "url": "https://music.amazon.it/albums/B0HWMJNSZ7",
+    "title": "겉돌아 (Fuori posto · Korean Version)",
+    "image": "assets/geotdora.webp",
+    "url": "/ko/fuori-posto/",
     "status": {
-      "it": "Amazon Music ↗",
-      "en": "Amazon Music ↗"
-    }
-  },
-  {
-    "title": "Modalità aereo",
-    "image": "assets/modalita-aereo.webp",
-    "url": "https://music.amazon.it/tracks/B0HV2LRZS9",
-    "status": {
-      "it": "Amazon Music ↗",
-      "en": "Amazon Music ↗"
+      "it": "Versione coreana →",
+      "en": "Korean version →",
+      "ro": "Versiunea coreeană →",
+      "ko": "곡 소개 및 감상 →"
     }
   },
   {
@@ -58,12 +42,25 @@
     }
   },
   {
+    "title": "Modalità aereo",
+    "image": "assets/modalita-aereo.webp",
+    "url": "https://open.spotify.com/track/3ciUQxtgctzZrHhDdsFcWk",
+    "status": {
+      "it": "Spotify ↗",
+      "en": "Spotify ↗",
+      "ro": "Spotify ↗",
+      "ko": "Spotify ↗"
+    }
+  },
+  {
     "title": "Non ancora",
     "image": "assets/non-ancora.webp",
-    "url": "https://open.spotify.com/artist/29gtG4dlqtavh1AdffM79r",
+    "url": "https://open.spotify.com/album/2x6mBkgcsgsHpzYXcFw3fg",
     "status": {
-      "it": "Profilo Spotify ↗",
-      "en": "Spotify profile ↗"
+      "it": "Spotify ↗",
+      "en": "Spotify ↗",
+      "ro": "Spotify ↗",
+      "ko": "Spotify ↗"
     }
   }
 ]
