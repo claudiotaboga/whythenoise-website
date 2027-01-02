@@ -136,7 +136,7 @@
     } else if (host==="open.spotify.com" || /^music\.amazon\.(it|co\.uk|com|com\.au|de|fr|es|ro|co\.jp)$/.test(host) || ["music.youtube.com","music.apple.com","deezer.com"].includes(host) || (["youtube.com","youtu.be"].includes(host)&&link.dataset.releaseTitle)) {
       const isProfile=host==="open.spotify.com"&&u.pathname.startsWith("/artist/");
       track("music_click",{music_platform:platforms[host]||"Amazon Music",destination_type:isProfile||u.pathname.includes("/artist/")?"artist_profile":"release",...(release?{release_title:release}:{}),...campaignParams});
-    } else if (u.origin===location.origin && ["/natale/","/ro/craciun/","/ko/christmas/"].includes(u.pathname)) {
+    } else if (u.origin===location.origin && ["/natale/","/en/christmas/","/ro/craciun/","/ko/christmas/"].includes(u.pathname)) {
       track("christmas_landing_click",{release_title:"Buon Natale, più o meno"});
     } else if (u.origin===location.origin && /\/WTN-(Press-Kit|Artist-Overview-2027)\.pdf$/i.test(u.pathname)) {
       track("presskit_download",{file_name:u.pathname.split("/").pop()});
